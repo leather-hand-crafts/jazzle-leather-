@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeatherCraft Shoes - Handcrafted Leather Goods</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">LeatherCraft Shoes</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Handcrafted Leather Shoes & Goods</h1>
+        <p>Discover timeless craftsmanship with our premium leather products.</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="shoe1.jpg" alt="Leather Boots">
+                <h3>Classic Leather Boots</h3>
+                <p>$150</p>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="bag1.jpg" alt="Leather Bag">
+                <h3>Handcrafted Leather Bag</h3>
+                <p>$200</p>
+                <button>Add to Cart</button>
+            </div>
+            <!-- Add more products as needed -->
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We specialize in high-quality, handcrafted leather shoes and accessories, made with traditional techniques and sustainable materials.</p>
+    </section>
+
+    <footer id="contact">
+        <h2>Contact</h2>
+        <p>Email: info@leathercraftshoes.com | Phone: (123) 456-7890</p>
+        <p>&copy; 2023 LeatherCraft Shoes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
